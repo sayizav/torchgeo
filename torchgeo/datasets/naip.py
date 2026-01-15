@@ -16,7 +16,7 @@ class NAIP(RasterDataset):
     The `National Agriculture Imagery Program (NAIP)
     <https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip>`_
     acquires aerial imagery during the agricultural growing seasons in the continental
-    U.S. A primary goal of the NAIP program is to make digital ortho photography
+    U.S. A primary goal of the NAIP program is to make digital orthophotography
     available to governmental agencies and the public within a year of acquisition.
 
     NAIP is administered by the USDA's Farm Service Agency (FSA) through the Aerial
